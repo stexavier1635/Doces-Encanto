@@ -1,0 +1,142 @@
+<html>
+
+<head>
+
+    <link href="estilo.css" rel="stylesheet"/>
+    <link href="contato.css" rel="stylesheet"/>
+
+    <link href="img/doces2.png" rel="icon" type="image/x-con">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+
+    <title>Contato - Doces Encanto</title>
+
+</head>
+
+<body>
+
+  
+    <header>
+
+        <div class="divHeader">
+
+            <img src="img/doces2.png" class="logo"/>
+
+            <nav>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                     <li><a href="contato.html">Contato</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+   
+    <main class="contato-main">
+
+        <h1 class="titulo-contato">Entre em Contato 💕</h1>
+
+        <p class="texto-contato">
+            Preencha o formulário abaixo para fazer encomendas, tirar dúvidas ou enviar sugestões.
+        </p>
+
+        <div id="formulario">
+
+            <form id="form-contato">
+
+                <fieldset>
+
+                    <legend>Informações do Cliente</legend>
+
+                    <label>Nome Completo</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome">
+
+                    <label>E-mail</label>
+                    <input type="email" id="email" placeholder="Digite seu e-mail">
+
+                    <label>Telefone</label>
+                    <input type="tel" id="telefone" placeholder="(11) 99999-9999">
+
+                    <label>Mensagem</label>
+                    <textarea id="mensagem" cols="30" rows="10" placeholder="Digite sua mensagem"></textarea>
+
+                    <label>Forma de Contato:</label>
+
+                    <div class="radio-group">
+
+                        <input type="radio" name="contato"> WhatsApp
+                        <input type="radio" name="contato"> E-mail
+
+                    </div>
+
+                    <label>Produto de Interesse:</label>
+
+                    <select>
+
+                        <option>Fatias de Bolo</option>
+                        <option>Morango com Chocolate</option>
+                        <option>Bolos Artesanais</option>
+                        <option>Cupcakes</option>
+                        <option>Docinhos Gourmet</option>
+
+                    </select>
+
+                    <div class="checkbox">
+
+                        <input type="checkbox">
+                        Desejo receber promoções e novidades
+
+                    </div>
+
+                    <input type="submit" value="Enviar" class="btn-enviar">
+
+                </fieldset>
+
+            </form>
+
+        </div>
+
+       
+       <div id="mensagem-retorno" class="mensagem-popup">
+
+    <h2>💕 Mensagem Enviada!</h2>
+
+    <p id="texto-mensagem"></p>
+
+    <button onclick="fecharMensagem()">Fechar</button>
+
+</div>
+
+    </main>
+
+   
+    <footer>
+
+        <img src="img/doces2.png" title="Doces Encanto" class="logo_footer"/>
+
+        <p>
+
+            Encomendas on-line: 
+
+            <a href="https://wa.me/5511981090128" target="_blank">
+                <i class="fa fa-whatsapp"></i> (11) 98109-0128
+            </a> | 
+
+            <a href="https://instagram.com/docesencanto" target="_blank">
+                <i class="fa fa-instagram"></i> @docesencanto
+            </a>
+
+        </p>
+
+    </footer>
+
+    <script src="form.js"></script>
+
+</body>
+
+</html>

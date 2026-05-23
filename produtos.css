@@ -1,0 +1,137 @@
+/*ESTILIZAÇÃO GERAL*/
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff8f8;
+}
+
+/*TÍTULO*/
+.produtos-titulo{
+    font-size: 45px;
+    font-weight: bold;
+    color: #d45d79;
+    font-family: cursive;
+    list-style: none;
+    text-align: center;
+    padding-top: 30px;
+    margin: 0;
+}
+
+.produtos-titulo li:before{
+    content: "🍰 ";
+}
+
+/*FUNDO*/
+main{
+    background: linear-gradient(#FFFFFF, #ffd6e0);
+    padding-bottom: 50px;
+}
+
+/*DATA*/
+.data{
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/*CONTAINER DOS CARDS*/
+.container{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/*CARD*/
+.card{
+    background-color: white;
+    width: 280px;
+    border-radius: 18px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card h2{
+    color: #d45d79;
+    margin-top: 15px;
+}
+
+.card p{
+    color: #666;
+    font-size: 17px;
+}
+
+/*PREÇO*/
+.preco{
+    font-size: 22px;
+    font-weight: bold;
+    color: #E98C92;
+}
+
+/*POP*/
+.pop{
+    margin: 0;
+    background-color: #fff8f8;
+}
+
+.pop img{
+    width: 650px;
+    height: 450px;
+    border-radius: 15px;
+}
+
+.pop h1{
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    color: #d45d79;
+}
+
+.pop p{
+    padding: 2% 7% 7% 7%;
+    margin: 0;
+    white-space: pre-line;
+    font-size: 20px;
+    text-align: justify;
+}
+
+/*SLIDER*/
+.slider{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.slider button{
+    background-color: #E98C92;
+    border: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.slider button:hover{
+    background-color: #d45d79;
+}

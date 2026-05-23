@@ -1,0 +1,98 @@
+<html>
+
+    <head>
+
+        <title>Doces Encanto</title>
+
+        <link href="produtos.css" rel="stylesheet">
+
+    </head>
+
+    <body>
+
+        <main>
+
+            <div class="pop">
+
+                <h1 id="nome-produto"></h1>
+
+                <!--SLIDER-->
+                <div class="slider">
+
+                    <button id="prevBtn">&#10094;</button>
+
+                    <img id="slider-img" src=""/>
+
+                    <button id="nextBtn">&#10095;</button>
+
+                </div>
+
+                <p id="desc-produto"></p>
+
+                <script>
+
+                    //CAPTURA OS PARÂMETROS
+                    function getParametro(infoCapturar){
+
+                        urlParametro = new URLSearchParams(window.location.search);
+
+                        return urlParametro.get(infoCapturar);
+
+                    }
+
+                    //NOME
+                    document.getElementById("nome-produto").textContent = getParametro("nomeProduto");
+
+                    //DESCRIÇÃO
+                    document.getElementById("desc-produto").textContent = getParametro("descProduto");
+
+                    //IMAGENS
+                   const imagens = getParametro("imgProduto")
+                ? getParametro("imgProduto").split('|')
+                : [];
+
+                    let index = 0;
+
+                    const sliderImg = document.getElementById("slider-img");
+
+                    //MOSTRAR IMAGENS
+                    function MostrarImagens(){
+
+                        if(imagens.length > 0){
+
+                            sliderImg.src = imagens[index];
+
+                        }
+
+                    }
+
+                    //BOTÃO ANTERIOR
+                    document.getElementById("prevBtn").onclick = function(){
+
+                        index = (index - 1 + imagens.length) % imagens.length;
+
+                        MostrarImagens();
+
+                    }
+
+                    //BOTÃO PRÓXIMO
+                    document.getElementById("nextBtn").onclick = function(){
+
+                        index = (index + 1) % imagens.length;
+
+                        MostrarImagens();
+
+                    }
+
+                    //PRIMEIRA IMAGEM
+                    MostrarImagens();
+
+                </script>
+
+            </div>
+
+        </main>
+
+    </body>
+
+</html>

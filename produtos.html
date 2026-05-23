@@ -1,0 +1,268 @@
+<html>
+
+<head>
+
+    <link href="estilo.css" rel="stylesheet"/>
+    <link href="produtos.css" rel="stylesheet"/>
+
+    <link href="img/doces2.png" rel="icon" type="image/x-con">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+
+    <title>Doces Encanto</title>
+
+    <script>
+
+        alert("Conheça nossos produtos!");
+
+        function abrirDetalhes(nome, imagens, descricao){
+
+            let listaImagens = imagens.join("|");
+
+            let url = `pop_produtos.html?nomeProduto=${encodeURIComponent(nome)}&imgProduto=${encodeURIComponent(listaImagens)}&descProduto=${encodeURIComponent(descricao)}`;
+
+            window.open(url, "_blank", "width=800,height=670");
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+   
+    <header>
+
+        <div class="divHeader">
+
+            <img src="img/doces2.png" class="logo"/>
+
+            <nav>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                      <li><a href="produtos.html">Produtos</a></li>
+                     <li><a href="contato.html">Contato</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    
+    <main>
+
+        <ul class="produtos-titulo">
+            <li>Nossos Produtos</li>
+        </ul>
+
+       
+        <p class="data">
+
+            <script>
+
+                dia = new Array("Domingo","Segunda-feira","Terça-Feira","Quarta-Feira","Quinta-Feira","Sexta-Feira","Sábado");
+
+                mes = new Array("Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro");
+
+                data = new Date;
+
+                document.write(dia[data.getDay()] + ", " + data.getDate() + " de " + mes[data.getMonth()] + " de " + data.getFullYear());
+
+            </script>
+
+        </p>
+
+      
+        <div class="container">
+
+          
+            <script>
+
+                let desc1 = "Deliciosas fatias de bolo recheadas e feitas artesanalmente. 💕";
+
+                let slider1 = [
+                    'img/fatia bolo.jpg',
+                    'img/fatiapop.jpg',
+                    'img/fatiapop2.jpg'
+                ];
+
+            </script>
+
+            <div class="card" onclick="abrirDetalhes('Fatias de Bolo', slider1, desc1)">
+
+                <img src="img/fatia bolo.jpg"/>
+
+                <h2>Fatias de Bolo</h2>
+
+                <p>Bolos recheados e saborosos</p>
+
+                <p class="preco">R$ 15/cada</p>
+
+            </div>
+
+
+
+           
+            <script>
+
+                let desc2 = "Morangos frescos cobertos com chocolate ao leite. 🍓🍫";
+
+                let slider2 = [
+                    'img/morango.jpg',
+                    'img/morangopop.jpg',
+                    'img/morangopop2.jpg'
+                ];
+
+            </script>
+
+            <div class="card" onclick="abrirDetalhes('Morango com Chocolate', slider2, desc2)">
+
+                <img src="img/morango.jpg"/>
+
+                <h2>Morango com Chocolate</h2>
+
+                <p>Morangos frescos cobertos</p>
+
+                <p class="preco">R$ 18/cada</p>
+
+            </div>
+
+
+
+           
+            <script>
+
+                let desc3 = "Bolos artesanais fofinhos e recheados para festas especiais. 🎂";
+
+                let slider3 = [
+                    'img/bolo.jpg',
+                    'img/bolopop.jpg',
+                    'img/bolopop2.jpg'
+                ];
+
+            </script>
+
+            <div class="card" onclick="abrirDetalhes('Bolos Artesanais', slider3, desc3)">
+
+                <img src="img/bolo.jpg"/>
+
+                <h2>Bolos Artesanais</h2>
+
+                <p>Massas fofinhas e recheadas</p>
+
+                <p class="preco">R$ 90/cada</p>
+
+            </div>
+
+
+
+          
+            <script>
+
+                let desc4 = "Cupcakes decorados perfeitos para festas e aniversários. 🧁";
+
+                let slider4 = [
+                    'img/cupcake.jpg',
+                    'img/cuppop.jpg',
+                    'img/cuppop2.jpg'
+                ];
+
+            </script>
+
+            <div class="card" onclick="abrirDetalhes('Cupcakes Decorados', slider4, desc4)">
+
+                <img src="img/cupcake.jpg"/>
+
+                <h2>Cupcakes Decorados</h2>
+
+                <p>Decoração delicada e divertida</p>
+
+                <p class="preco">R$ 12/cada</p>
+
+            </div>
+
+
+
+            <script>
+
+                let desc5 = "Docinhos gourmet feitos com ingredientes especiais. 🍬";
+
+                let slider5 = [
+                    'img/gourmet.jpg',
+                    'img/festapop.jpg',
+                    'img/festapop2.jpg'
+                ];
+
+            </script>
+
+            <div class="card" onclick="abrirDetalhes('Docinhos Gourmet', slider5, desc5)">
+
+                <img src="img/gourmet.jpg"/>
+
+                <h2>Docinhos Gourmet</h2>
+
+                <p>Brigadeiros e doces especiais</p>
+
+                <p class="preco">R$ 4/unidade</p>
+
+            </div>
+
+
+
+          
+            <script>
+
+                let desc6 = "Caixas presenteáveis cheias de doces deliciosos. 🎁";
+
+                let slider6 = [
+                    'img/caixa.jpg',
+                    'img/caixapop.jpg',
+                    'img/caixapop2.jpg'
+                ];
+
+            </script>
+
+            <div class="card" onclick="abrirDetalhes('Caixa Presente', slider6, desc6)">
+
+                <img src="img/caixa.jpg"/>
+
+                <h2>Caixa Presente</h2>
+
+                <p>Perfeita para presentear</p>
+
+                <p class="preco">R$ 45/cada</p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+   
+    <footer>
+
+        <img src="img/doces2.png" title="Doces Encanto" class="logo_footer"/>
+
+        <p>
+
+            Encomendas on-line: 
+
+            <a href="https://wa.me/5511981090128" target="_blank">
+                <i class="fa fa-whatsapp"></i> (11) 98109-0128
+            </a> | 
+
+            <a href="https://instagram.com/steffany.xavierr" target="_blank">
+                <i class="fa fa-instagram"></i> @docesencanto
+            </a>
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
